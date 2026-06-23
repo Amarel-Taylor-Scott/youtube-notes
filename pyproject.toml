@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "youtube-notes"
+version = "0.1.0"
+description = "Turn a transcript (SRT/VTT/JSON/text) or a YouTube video into clean, sectioned, summarized Markdown notes — pure-stdlib core, optional YouTube fetching."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Amarel Taylor Scott" }]
+keywords = ["youtube", "transcript", "markdown", "notes", "summarization", "srt", "vtt"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Text Processing :: Markup :: Markdown",
+]
+dependencies = []
+
+[project.optional-dependencies]
+youtube = ["youtube-transcript-api>=0.6"]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[project.urls]
+Repository = "https://github.com/Amarel-Taylor-Scott/youtube-notes"
+
+[project.scripts]
+youtube-notes = "youtube_notes.cli:main"
+
+[tool.setuptools]
+packages = ["youtube_notes"]

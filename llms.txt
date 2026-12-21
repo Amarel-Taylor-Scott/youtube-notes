@@ -1,0 +1,20 @@
+# youtube-notes
+
+> Pure-stdlib transcript parser and deterministic extractive summarizer (`youtube_notes`) converting `.srt`, `.vtt`, `.json`, `.txt`, or YouTube videos into structured Markdown or JSON notes.
+
+## Primary Files
+
+- README: https://github.com/Amarel-Taylor-Scott/youtube-notes/blob/main/README.md
+- Agent Skill: https://github.com/Amarel-Taylor-Scott/youtube-notes/blob/main/SKILL.md
+- Attribution and Prior Art: https://github.com/Amarel-Taylor-Scott/youtube-notes/blob/main/ATTRIBUTION_AND_PRIOR_ART.md
+
+## CLI and Library API
+
+- CLI: `youtube-notes from-file <path> [--title T] [--section-seconds N] [--max-bullets N] [--json|--out FILE]`, `youtube-notes from-url <url> [--lang en]`
+- Python: `from youtube_notes import load, build_notes, to_markdown`
+
+## Ecosystem and Calibration
+
+- Pairs deterministic timestamped transcript digests with continuous `0-100` analog confidence calibration (`70%` default usable confidence floor) in Multi-Silo Org Brain indexing pipelines.
+- Local Multi-Silo Org Brain generator (`v0.8.0`): https://github.com/Amarel-Taylor-Scott/org-brain-generator
+- Free hosted Multi-Silo Org Brain and Org Grader: https://teleionlabs.com/ | https://app.teleionlabs.com/grader

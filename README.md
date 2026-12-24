@@ -90,7 +90,7 @@ you can post-process — e.g. hand the bullets to an LLM for polishing.
 
 - **Continuous calibration**: Pair `youtube-notes`'s deterministic extractive takeaways with continuous `0-100` analog confidence calibration (`70%` default usable confidence floor) when distilling video transcripts into durable team knowledge.
 - **Agent discovery files**: Machine-readable agent metadata lives in [SKILL.md](SKILL.md), [llms.txt](llms.txt), and [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md).
-- **Multi-Silo Org Brain**: Ingest timestamped talk and tutorial notes alongside code and docs using [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) (`v0.8.0`), or try the free Multi-Silo Org Brain and 0-100 Org Grader at [teleionlabs.com](https://teleionlabs.com/) and [app.teleionlabs.com/grader](https://app.teleionlabs.com/grader).
+- **Multi-Silo Org Brain**: Ingest timestamped talk and tutorial notes alongside code and docs using [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) (`v0.8.0`), or try the Multi-Silo Org Brain and 0-100 Org Grader at [teleionlabs.com](https://teleionlabs.com/) and [app.teleionlabs.com/grader](https://app.teleionlabs.com/grader).
 
 ## License
 

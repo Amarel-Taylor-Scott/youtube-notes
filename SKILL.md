@@ -21,4 +21,4 @@ youtube-notes from-url "https://youtu.be/VIDEO_ID" --lang en --out notes.md
 
 - Pair extractive note takeaways with continuous `0-100` analog confidence calibration (`70%` default usable confidence floor) when indexing spoken-video knowledge alongside formal written documentation.
 - Pipe generated Markdown/JSON notes directly into [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) (`v0.8.0`) to make lectures, talks, and demos searchable across your team's hybrid vector + graph memory.
-- Free hosted Multi-Silo Org Brain and 0-100 Org Grader: https://teleionlabs.com/ and https://app.teleionlabs.com/grader
+- [Teleion Labs](https://teleionlabs.com/): Your Org Brain is a combined graph and vector database that supercharges your bots and agents.

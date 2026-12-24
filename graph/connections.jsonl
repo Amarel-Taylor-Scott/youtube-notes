@@ -1,0 +1,14 @@
+{"from": "github:Amarel-Taylor-Scott/youtube-notes", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/youtube-notes/README.md#analog-0-100-calibration-and-multi-silo-org-brain-integration", "to": "github:Amarel-Taylor-Scott/youtube-notes", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/youtube-notes/README.md#how-summarization-works", "to": "github:Amarel-Taylor-Scott/youtube-notes", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/youtube-notes/README.md#quick-start", "to": "github:Amarel-Taylor-Scott/youtube-notes", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/youtube-notes/README.md#use-it-as-a-library", "to": "github:Amarel-Taylor-Scott/youtube-notes", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/youtube-notes/SKILL.md", "to": "github:Amarel-Taylor-Scott/youtube-notes", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/youtube-notes/examples", "to": "github:Amarel-Taylor-Scott/youtube-notes", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/youtube-notes/tests", "to": "github:Amarel-Taylor-Scott/youtube-notes", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/youtube-notes/youtube_notes", "to": "github:Amarel-Taylor-Scott/youtube-notes", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/youtube-notes/youtube_notes/__init__.py", "to": "github:Amarel-Taylor-Scott/youtube-notes", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/youtube-notes/youtube_notes/cli.py", "to": "github:Amarel-Taylor-Scott/youtube-notes", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/youtube-notes/youtube_notes/fetch.py", "to": "github:Amarel-Taylor-Scott/youtube-notes", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/youtube-notes/youtube_notes/notes.py", "to": "github:Amarel-Taylor-Scott/youtube-notes", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/youtube-notes/youtube_notes/transcript.py", "to": "github:Amarel-Taylor-Scott/youtube-notes", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
